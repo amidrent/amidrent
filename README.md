@@ -13,7 +13,7 @@ Previously ML Engineer Intern on the **YandexGPT Pretrain Quality Team**, where 
 | Project | Focus | Technical Highlights |
 | --- | --- | --- |
 | **[`second-brain`](https://github.com/amidrent/second-brain)** | Bitemporal Agent Memory & Evals | Local memory engine for AI agents (`SQLite WAL + FTS5 + MCP`, zero npm deps): as-of / known-at temporal queries, verbatim source grounding, contradiction tracking, and Dev/Held-Out ablations (`R@5 82.9% -> 84.3%`, `Dup@5 12.5% -> 0%`, `87.5%` win / `0%` loss, `95.3%` faithfulness in blind dual-judge A/B evals). |
-| **[`hilbert-agent`](https://github.com/amidrent/hilbert-agent)** | Sandboxed Multi-Tenant AI Agent | Self-hosted Telegram research assistant (`v0.3.4`) confined with **Linux Landlock ABI >= 8** and an `action_principal x delivery_audience` ACL matrix (`58/58` probes, `0` leaks), per-scope Markdown vaults, isolated guest model, and read-only `Second Brain` proxy. |
+| **[`hilbert-agent`](https://github.com/amidrent/hilbert-agent)** | Sandboxed Multi-Tenant AI Agent | Self-hosted Telegram research assistant (`v0.3.4`) confined with **`bubblewrap` (`bwrap`) OS sandboxing**, non-root `systemd`, and an `action_principal x delivery_audience` ACL matrix (`58` probes, `65/65` ACL eval assertions, `141/141` security tests, `0` leaks), with per-scope Markdown vaults, isolated guest model, and `Second Brain` MCP integration. |
 | **[`darkfactory`](https://github.com/amidrent/darkfactory)** | Verified Multi-Agent SDLC | Go multi-agent spec-to-PR orchestrator (`v3`): **TLA+ / TLC** protocol verification, isolated `bwrap`/Docker test gates, parallel cross-family spec & blind code review, automated rework loop, and a hash-chained append-only audit log (`166k+` events). |
 | **[`pi-persistent`](https://github.com/amidrent/pi-persistent)** | KV-Cache-Stable Agent Harness | Zero-dependency persistent execution mode for coding agents: append-only `EffortLedger` preserving `97-99%` prompt cache hit across effort switches, verifiable `/goal` loop (`--verify` / `--deliverable`), compaction resilience, and a no-progress circuit breaker. |
 | **[`formal-math-papers`](https://github.com/amidrent/formal-math-papers)** · **[`autoresearcher`](https://github.com/amidrent/autoresearcher)** | Formal Math & Verifier-Gated Research | Falsify-first optimization research pipeline (`Z3`/`SymPy`/exact rational oracles -> **Lean 4**, `0 sorry`, standard axioms only) with **4 machine-verified preprints / 19 certified theorems** and interactive proof explorers at [`amidrent.github.io/formal-math-papers`](https://amidrent.github.io/formal-math-papers/). |
@@ -26,7 +26,7 @@ Previously ML Engineer Intern on the **YandexGPT Pretrain Quality Team**, where 
 
 - **LLM & Agents:** Agent Harnesses, MCP, RAG / Hybrid Search, Reranking, Agent Memory, Behavioral & Red-Team Evals
 - **ML & Optimization:** PyTorch, HuggingFace, DDP, Z3, SymPy
-- **Languages & Infra:** Python, Go, Rust (PyO3), TypeScript, SQL, Bash, Lean 4, TLA+, Docker, Linux (`Landlock`/`bwrap`), SQLite, GCP
+- **Languages & Infra:** Python, Go, Rust (PyO3), TypeScript, SQL, Bash, Lean 4, TLA+, Docker, Linux (`bwrap`, `systemd`), SQLite, GCP
 
 ### Contact
 
