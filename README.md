@@ -12,22 +12,24 @@ Previously ML Engineer Intern on the **YandexGPT Pretrain Quality Team**, where 
 
 | Project | Focus | Technical Highlights |
 | --- | --- | --- |
-| **[`darkfactory`](https://github.com/amidrent/darkfactory)** | Verified Multi-Agent SDLC | Go multi-agent spec-to-PR orchestrator (`v3`): **TLA+ / TLC** protocol verification, isolated `bwrap`/Docker test gates, blind cross-model code review, automated rework loop, and a hash-chained append-only audit log (`166k+` events). |
-| **[`hilbert-agent`](https://github.com/amidrent/hilbert-agent)** | Sandboxed Telegram AI Agent & Memory | Telegram AI agent (`v0.3.3`) isolated with **Linux Landlock ABI 8** and an ACL matrix (`58/58` probes, `0` leaks), backed by hybrid memory over `178k+` docs (`FTS5 + RRF + MMR`). Dev/Held-Out ablations lifted `R@5` from `82.9%` to `84.3%` and achieved `87.5%` win / `0%` loss (`95.3%` faithfulness) in blind A/B evals. |
-| **[`autoresearcher`](https://github.com/amidrent/autoresearcher)** | Formal Math Research Agent | Research AI agent for optimization that proposes conjectures, filters false claims via counterexample search in `Z3` and `SymPy`, and formalizes remaining results in **Lean 4** (`160` machine-checked declarations on `main`, `0 sorry`, standard axioms only). |
-| **[`music-restoration`](https://github.com/amidrent/music-restoration)** | Rust / PyO3 Audio DSP Pipeline | Audio restoration pipeline (`v5.1`) with a `Rust`/`PyO3` DSP core (`20–23.6x` speedup with bit-exact PCM SHA-256 parity), `28/30` wins vs SS-PEW (`19.99 dB` median SDR, `10/10` clean controls with `0` false positives), and `600+` regression tests. |
+| **[`second-brain`](https://github.com/amidrent/second-brain)** | Bitemporal Agent Memory & Evals | Local memory engine for AI agents (`SQLite WAL + FTS5 + MCP`, zero npm deps): as-of / known-at temporal queries, verbatim source grounding, contradiction tracking, and Dev/Held-Out ablations (`R@5 82.9% -> 84.3%`, `Dup@5 12.5% -> 0%`, `87.5%` win / `0%` loss, `95.3%` faithfulness in blind dual-judge A/B evals). |
+| **[`hilbert-agent`](https://github.com/amidrent/hilbert-agent)** | Sandboxed Multi-Tenant AI Agent | Self-hosted Telegram research assistant (`v0.3.4`) confined with **Linux Landlock ABI >= 8** and an `action_principal x delivery_audience` ACL matrix (`58/58` probes, `0` leaks), per-scope Markdown vaults, isolated guest model, and read-only `Second Brain` proxy. |
+| **[`darkfactory`](https://github.com/amidrent/darkfactory)** | Verified Multi-Agent SDLC | Go multi-agent spec-to-PR orchestrator (`v3`): **TLA+ / TLC** protocol verification, isolated `bwrap`/Docker test gates, parallel cross-family spec & blind code review, automated rework loop, and a hash-chained append-only audit log (`166k+` events). |
+| **[`pi-persistent`](https://github.com/amidrent/pi-persistent)** | KV-Cache-Stable Agent Harness | Zero-dependency persistent execution mode for coding agents: append-only `EffortLedger` preserving `97-99%` prompt cache hit across effort switches, verifiable `/goal` loop (`--verify` / `--deliverable`), compaction resilience, and a no-progress circuit breaker. |
+| **[`formal-math-papers`](https://github.com/amidrent/formal-math-papers)** · **[`autoresearcher`](https://github.com/amidrent/autoresearcher)** | Formal Math & Verifier-Gated Research | Falsify-first optimization research pipeline (`Z3`/`SymPy`/exact rational oracles -> **Lean 4**, `0 sorry`, standard axioms only) with **4 machine-verified preprints / 19 certified theorems** and interactive proof explorers at [`amidrent.github.io/formal-math-papers`](https://amidrent.github.io/formal-math-papers/). |
+| **[`music-restoration`](https://github.com/amidrent/music-restoration)** | Rust / PyO3 Audio DSP & Audio-QA | Transparency-first audio restoration pipeline (`v5.1`): `Rust`/`PyO3` DSP core (`20-24x` speedup with byte-exact PCM SHA-256 parity), MCP tool server, `28/30` wins vs SS-PEW (`19.99 dB` median SDR, `10/10` clean controls with `0` false positives), blind ABX, and `600+` tests. |
 | **[`optimization-books`](https://github.com/amidrent/optimization-books)** | Illustrated Optimization Textbooks | 4-volume A4 textbook series for FAMCS BSU (`v2.0.0`, `643` pages, `50` vector SVGs, `12/12` SymPy-verified, MIT): theory textbook, problem workbook, 46 exam tickets with proofs, and quick guide. Live preview: [`amidrent.github.io/optimization-books`](https://amidrent.github.io/optimization-books/). |
 
 ---
 
 ### Core Stack
 
-- **LLM & Agents:** Agent Harnesses, RAG / Hybrid Search, Reranking, Agent Memory, Evals
+- **LLM & Agents:** Agent Harnesses, MCP, RAG / Hybrid Search, Reranking, Agent Memory, Behavioral & Red-Team Evals
 - **ML & Optimization:** PyTorch, HuggingFace, DDP, Z3, SymPy
-- **Languages & Infra:** Python, Go, Rust (PyO3), TypeScript, SQL, Bash, Lean 4, TLA+, Docker, Linux, SQLite, GCP
+- **Languages & Infra:** Python, Go, Rust (PyO3), TypeScript, SQL, Bash, Lean 4, TLA+, Docker, Linux (`Landlock`/`bwrap`), SQLite, GCP
 
 ### Contact
 
-- **Location:** Minsk (Office / Hybrid / Remote)
+- **Location:** Minsk, Belarus (Office / Hybrid / Remote)
 - **Email:** `mydum.bsu@gmail.com`
 - **Telegram:** [`t.me/mydum`](https://t.me/mydum)
